@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnHub | Online Learning Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Learn<span>Hub</span></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="register-btn">Register</a>
+            </div>
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="small-title">WELCOME TO LEARNHUB</p>
+                <h1>Unlock Your Potential With <span>Online Learning</span></h1>
+                <p class="hero-description">Learn new skills, explore new opportunities and build your future with our online courses.</p>
+                <div class="hero-buttons">
+                    <a href="register.html" class="primary-btn">Start Learning</a>
+                    <a href="#courses" class="secondary-btn">Explore Courses</a>
+                </div>
+                <div class="statistics">
+                    <div><h2>20+</h2><p>Online Courses</p></div>
+                    <div><h2>500+</h2><p>Students</p></div>
+                    <div><h2>10+</h2><p>Expert Mentors</p></div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-card">
+                    <div class="image-icon">🎓</div>
+                    <h2>Learn Anywhere</h2>
+                    <p>Build your knowledge and achieve your career goals.</p>
+                    <div class="learning-status"><span>Learning Progress</span><strong>85%</strong></div>
+                    <div class="progress-bar"><div></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="search-section">
+            <h2>Find Your Perfect Course</h2>
+            <p>Search and explore courses to improve your skills.</p>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search courses..." aria-label="Search courses">
+                <button id="searchBtn">Search</button>
+            </div>
+        </section>
+
+        <section class="courses-section" id="courses">
+            <div class="section-heading">
+                <p>OUR COURSES</p>
+                <h2>Explore Popular Courses</h2>
+                <span>Choose your favourite course and start learning today.</span>
+            </div>
+            <div class="course-container" id="courseList"></div>
+            <p id="noResults" class="no-results">No courses found.</p>
+        </section>
+
+        <section class="about-section" id="about">
+            <div class="about-content">
+                <p class="small-title">ABOUT LEARNHUB</p>
+                <h2>Education Is The Key To A Better Future</h2>
+                <p>LearnHub is an online learning platform designed to help students develop their technical skills and knowledge. Our platform provides simple and accessible learning resources for everyone.</p>
+                <a href="register.html" class="primary-btn">Join Us Today</a>
+            </div>
+            <div class="about-box">
+                <div class="about-icon">📚</div>
+                <h3>Learn At Your Own Pace</h3>
+                <p>Access learning materials anytime and improve your knowledge.</p>
+            </div>
+        </section>
+
+        <section class="features-section">
+            <div class="section-heading">
+                <p>OUR FEATURES</p>
+                <h2>Why Choose LearnHub?</h2>
+            </div>
+            <div class="features-container">
+                <div class="feature-card"><div>💻</div><h3>Online Learning</h3><p>Learn from anywhere using your computer or mobile.</p></div>
+                <div class="feature-card"><div>🎯</div><h3>Skill Development</h3><p>Improve your technical and professional skills.</p></div>
+                <div class="feature-card"><div>📈</div><h3>Track Progress</h3><p>Monitor your learning journey and achievements.</p></div>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <h2>Start Your Learning Journey Today!</h2>
+            <p>Join LearnHub and develop your skills.</p>
+            <a href="register.html" class="primary-btn">Create Free Account</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div><h2>Learn<span>Hub</span></h2><p>Your journey towards better learning starts here.</p></div>
+            <div><h3>Quick Links</h3><a href="#home">Home</a><a href="#courses">Courses</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+            <div><h3>Account</h3><a href="login.html">Login</a><a href="register.html">Register</a></div>
+        </div>
+        <div class="copyright"><p>© 2026 LearnHub. All Rights Reserved.</p></div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
